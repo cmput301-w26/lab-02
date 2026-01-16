@@ -1,0 +1,9 @@
+<resources>
+    <!-- Maroon primary -->
+    <color name="md_theme_primary">#800000</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+
+    <!-- Optional secondary (slightly lighter maroon) -->
+    <color name="md_theme_secondary">#A00000</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+</resources>
